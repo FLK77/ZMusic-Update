@@ -2,11 +2,9 @@
 
 Ce dépôt sert seulement aux mises à jour de ZMusic, un studio de musique pour Windows. ZMusic les cherche et les installe tout seul : il n'y a rien à télécharger ici à la main.
 
-Chaque version contient :
-
-- `stable.json` : la description de la version, avec l'empreinte de chaque fichier ;
-- `stable.sig` : sa signature, que ZMusic vérifie avant d'installer quoi que ce soit ;
-- `ZMusic-…-vers-….zmaj` : seulement ce qui change depuis une version précédente.
+- `stable.json` : la dernière version, avec l'empreinte de chaque fichier ;
+- `signatures/` : la signature de chaque annonce, que ZMusic vérifie avant d'installer quoi que ce soit ;
+- `v…/ZMusic-…-vers-….zmaj` : seulement ce qui change depuis une version précédente.
 
 L'installateur et le code source ne sont pas ici.
 
