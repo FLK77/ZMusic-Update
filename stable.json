@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "produit": "ZMusic",
+  "version": "0.1.1",
+  "canal": "stable",
+  "arch": "x64",
+  "date": "2026-12-29",
+  "notes": "Les mises à jour automatiques sont activées.",
+  "fichiers": [
+    {
+      "nom": "ZMusic.exe",
+      "taille": 2802176,
+      "sha256": "16b97a59ac79f47d973b4863f194d7a182346c6506427fc66917252d42a19acc"
+    },
+    {
+      "nom": "app/LICENCES.txt",
+      "taille": 428673,
+      "sha256": "3c8f2af498f57fa9c1a2a64087745e431af52a50fcdbc6c7ab19e9dcacaf7bd1"
+    },
+    {
+      "nom": "app/ZMusic Plugins.exe",
+      "taille": 9889792,
+      "sha256": "dbb6bbcc0850b55d3d43cec4d12d54d4f8efb9aea868b9d8e98a3a5d511026e1"
+    },
+    {
+      "nom": "app/ZMusic Studio.exe",
+      "taille": 15787520,
+      "sha256": "da7e84dd77884c3f90c35440df998bd828e431b410021e991f180a61013aea9d"
+    },
+    {
+      "nom": "app/msvcp140.dll",
+      "taille": 643512,
+      "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca"
+    },
+    {
+      "nom": "app/msvcp140_1.dll",
+      "taille": 35768,
+      "sha256": "206c931bf90fdad8816de3b5e2ef80b2bcaa9406c89ecc05fe6fddffe251e982"
+    },
+    {
+      "nom": "app/notes.onnx",
+      "taille": 230444,
+      "sha256": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec"
+    },
+    {
+      "nom": "app/onnxruntime.dll",
+      "taille": 20602168,
+      "sha256": "348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042"
+    },
+    {
+      "nom": "app/vcruntime140.dll",
+      "taille": 178616,
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+    },
+    {
+      "nom": "app/vcruntime140_1.dll",
+      "taille": 50112,
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e"
+    },
+    {
+      "nom": "app/voix-df.onnx",
+      "taille": 3340803,
+      "sha256": "23114ce3b0f6464b763ee62f7bb8aab6b2a129a21eabd5bcfe59413db05f278a"
+    },
+    {
+      "nom": "app/voix-enc.onnx",
+      "taille": 1954042,
+      "sha256": "7c5399d3da8a50ebef1c1a0ae421b33376aa5e45d0e92df16da7e83c9c131916"
+    },
+    {
+      "nom": "app/voix-erb.onnx",
+      "taille": 3292397,
+      "sha256": "ab669a1d10afe20911728b33053a452071042317a90581092b325da7b2f9d895"
+    }
+  ],
+  "correctifs": []
+}
