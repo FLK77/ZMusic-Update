@@ -1,16 +1,16 @@
 {
   "format": 1,
   "produit": "ZMusic",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "canal": "stable",
   "arch": "x64",
   "date": "2026-12-30",
-  "notes": "- Corrigé : ZMusic ne s'ouvrait pas sur certains PC, sans rien dire.\n- Si ZMusic n'arrive pas à démarrer, un message l'explique.\n- Paroles : un onglet pour écrire, garder plusieurs versions et proposer une mélodie sur tes mots.\n- Automatisation : arme le bouton, bouge un réglage pendant la lecture, ZMusic retient le geste.\n- Mastering : un ou plusieurs morceaux déjà mixés, avec écoute avant et après.\n- Clavier : accords, arpèges et gamme. Boucleur : quatre façons de jouer et un pavé d'effets.\n- Harmonies : une, deux ou trois voix, huit timbres, et les bons intervalles.\n- Ta tessiture, des exercices par partie et vingt-cinq accordages.\n- Séparation en 5 pistes : relance l'installateur ZMusic une fois pour l'ajouter.\n- Corrigé : une erreur à la fermeture, et une fausse alerte de son introuvable avec les plugins.",
+  "notes": "- Corrigé : le micro se choisit et reste ouvert, même après un changement de mode.\n- Quand Windows refuse le micro, ZMusic dit pourquoi et ouvre le bon réglage.\n- Un micro refusé ne coupe plus le casque.\n- Corrigé : ZMusic ne s'ouvrait pas sur certains PC, sans rien dire.\n- Si ZMusic n'arrive pas à démarrer, un message l'explique.\n- Paroles : un onglet pour écrire, garder plusieurs versions et proposer une mélodie sur tes mots.\n- Automatisation : arme le bouton, bouge un réglage pendant la lecture, ZMusic retient le geste.\n- Mastering : un ou plusieurs morceaux déjà mixés, avec écoute avant et après.\n- Clavier : accords, arpèges et gamme. Boucleur : quatre façons de jouer et un pavé d'effets.\n- Harmonies : une, deux ou trois voix, huit timbres, et les bons intervalles.\n- Ta tessiture, des exercices par partie et vingt-cinq accordages.\n- Séparation en 5 pistes : relance l'installateur ZMusic une fois pour l'ajouter.\n- Corrigé : une erreur à la fermeture, et une fausse alerte de son introuvable avec les plugins.",
   "fichiers": [
     {
       "nom": "ZMusic.exe",
       "taille": 2803712,
-      "sha256": "16a0f248d4d49bbaa219aba447195b7061413f6a423c5240a172264020d0aa30"
+      "sha256": "8a4ff01e8262549bbc571be9ba07ff0c9b7d3fb9295cc74bef53c47d8369d6a8"
     },
     {
       "nom": "app/LICENCES.txt",
@@ -20,12 +20,12 @@
     {
       "nom": "app/ZMusic Plugins.exe",
       "taille": 9890816,
-      "sha256": "b9e5f71da326564f64d484a146d8c498b6dadf4a3885e4554df7510839e569bb"
+      "sha256": "436c3d126617e2be2ee4792f830f26b2c46121d3824a741a3864709a0a62d0ed"
     },
     {
       "nom": "app/ZMusic Studio.exe",
-      "taille": 16197632,
-      "sha256": "e093d9ac28f5683b32020aea0357a536afbbcf8f8763264c4486e9d5acfc9190"
+      "taille": 16233984,
+      "sha256": "628a8b1924925b8fa0fa3aa849949191379e3edbe67bfea970b1ecd92aeec791"
     },
     {
       "nom": "app/msvcp140.dll",
@@ -75,16 +75,22 @@
   ],
   "correctifs": [
     {
+      "depuis": "0.2.1",
+      "fichier": "ZMusic-0.2.1-vers-0.2.2.zmaj",
+      "taille": 836021,
+      "sha256": "50205c243be9131a2a23d90151975839a4eccd33a22e6f1200d358bbf88bbc39"
+    },
+    {
       "depuis": "0.2.0",
-      "fichier": "ZMusic-0.2.0-vers-0.2.1.zmaj",
-      "taille": 104683,
-      "sha256": "f017cda5d18d74f0e66763ff51c8ef3839d04bfcbb082f223914763ac2d196ce"
+      "fichier": "ZMusic-0.2.0-vers-0.2.2.zmaj",
+      "taille": 935715,
+      "sha256": "bf9881017437d97ad462bb8334eb1a933970595eb9cfb49b72370eeb42026948"
     },
     {
       "depuis": "0.1.1",
-      "fichier": "ZMusic-0.1.1-vers-0.2.1.zmaj",
-      "taille": 1269942,
-      "sha256": "679186c4a23e47ba7fba2daa263c50ad6040e62938249d042d8d6c23c86ba6a4"
+      "fichier": "ZMusic-0.1.1-vers-0.2.2.zmaj",
+      "taille": 1305504,
+      "sha256": "c72adb80deac2718c48bbf014fc2827dfa0e1f34e26c7dd1cd88edb1c02d0099"
     }
   ]
 }
