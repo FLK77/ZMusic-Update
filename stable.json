@@ -1,31 +1,31 @@
 {
   "format": 1,
   "produit": "ZMusic",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "canal": "stable",
   "arch": "x64",
-  "date": "2026-12-29",
-  "notes": "Les mises à jour automatiques sont activées.",
+  "date": "2026-12-30",
+  "notes": "- Paroles : un onglet pour écrire, garder plusieurs versions et proposer une mélodie sur tes mots.\n- Automatisation : arme le bouton, bouge un réglage pendant la lecture, ZMusic retient le geste.\n- Mastering : un ou plusieurs morceaux déjà mixés, avec écoute avant et après.\n- Clavier : accords, arpèges et gamme. Boucleur : quatre façons de jouer et un pavé d'effets.\n- Harmonies : une, deux ou trois voix, huit timbres, et les bons intervalles.\n- Ta tessiture, des exercices par partie et vingt-cinq accordages.\n- Séparation en 5 pistes : relance l'installateur ZMusic une fois pour l'ajouter.\n- Corrigé : une erreur à la fermeture, et une fausse alerte de son introuvable avec les plugins.",
   "fichiers": [
     {
       "nom": "ZMusic.exe",
       "taille": 2802176,
-      "sha256": "16b97a59ac79f47d973b4863f194d7a182346c6506427fc66917252d42a19acc"
+      "sha256": "75e8316ea67bb9c892978fd2a327887c4b9c4b4bdf040ea67a07da39620e879a"
     },
     {
       "nom": "app/LICENCES.txt",
-      "taille": 428673,
-      "sha256": "3c8f2af498f57fa9c1a2a64087745e431af52a50fcdbc6c7ab19e9dcacaf7bd1"
+      "taille": 428685,
+      "sha256": "de9af7ef299b5707b940672b3c5dec315fb09b168d778fffb7fa9529d99fea87"
     },
     {
       "nom": "app/ZMusic Plugins.exe",
       "taille": 9889792,
-      "sha256": "dbb6bbcc0850b55d3d43cec4d12d54d4f8efb9aea868b9d8e98a3a5d511026e1"
+      "sha256": "678914d885d0252d9c7072516dad8b50655e13744423ca0cc67f081bf2cf2c03"
     },
     {
       "nom": "app/ZMusic Studio.exe",
-      "taille": 15787520,
-      "sha256": "da7e84dd77884c3f90c35440df998bd828e431b410021e991f180a61013aea9d"
+      "taille": 16196608,
+      "sha256": "26f3535d2368f3c6a64d8b1efff18edfd203b50d7856483900365b3cb60a0bcc"
     },
     {
       "nom": "app/msvcp140.dll",
@@ -73,5 +73,12 @@
       "sha256": "ab669a1d10afe20911728b33053a452071042317a90581092b325da7b2f9d895"
     }
   ],
-  "correctifs": []
+  "correctifs": [
+    {
+      "depuis": "0.1.1",
+      "fichier": "ZMusic-0.1.1-vers-0.2.0.zmaj",
+      "taille": 1170209,
+      "sha256": "9f82dc95c12f32de8e3b8c98627d629664be726bc5e739984407c500a400c032"
+    }
+  ]
 }
